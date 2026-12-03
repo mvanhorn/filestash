@@ -66,8 +66,6 @@ body:not(.dark-mode) .component_videoplayer {
     .component_videoplayer .loader { top: calc(50% - 60px); }
 }
 .component_videoplayer .videoplayer_control {
-    transition: 0.5s opacity ease;
-    opacity: 0;
     display: flex;
     text-align: left;
     position: absolute;
